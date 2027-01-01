@@ -170,6 +170,7 @@ We welcome all researchers to contribute to this repository and further contribu
 | [Memory-assisted prompt editing to improve GPT-3 after deployment](http://arxiv.org/abs/2201.06009v7) | MemPrompt | 2022 | arxiv | memory | [PDF](http://arxiv.org/pdf/2201.06009v7.pdf) | 
 | [MemGPT:Towards LLMsasOperating Systems](https://arxiv.org/abs/2310.08560) | MemGPT | 2023 | arxiv | memory | [PDF](https://arxiv.org/pdf/2310.08560.pdf) | 
 | [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250) | MemoryBank | 2023 | arxiv | memory | [PDF](https://arxiv.org/pdf/2305.10250.pdf) | 
+| [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) | MixUA | 2026 | arxiv | memory | [PDF](https://arxiv.org/pdf/2611.10439) | 
 
 
 ## ⚙️ Training-time Personalized Alignment
